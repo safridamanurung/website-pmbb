@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universitas Cendekia Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#beranda" class="logo">
+        <span>UCN</span>
+        <div>
+            <strong>UNIVERSITAS</strong>
+            <small>CENDEKIA NUSANTARA</small>
+        </div>
+    </a>
+
+    <nav id="nav">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Tentang</a>
+        <a href="#prodi">Program Studi</a>
+        <a href="#pendaftaran">Pendaftaran</a>
+    </nav>
+
+    <a href="#pendaftaran" class="nav-button">Daftar Sekarang</a>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+</header>
+
+<section class="hero" id="beranda">
+    <div class="hero-content">
+        <span class="tag">PENERIMAAN MAHASISWA BARU 2026</span>
+        <h1>Bangun Masa Depanmu, Mulai dari <span>Pendidikan Berkualitas.</span></h1>
+        <p>
+            Temukan potensi terbaikmu dan raih cita-cita
+            bersama Universitas Cendekia Nusantara.
+        </p>
+        <div class="hero-buttons">
+            <a href="#pendaftaran" class="btn-primary">Mulai Pendaftaran →</a>
+            <a href="#profil" class="btn-outline">Kenali Kampus</a>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div><h2>15+</h2><p>Tahun Pengalaman</p></div>
+    <div><h2>12</h2><p>Program Studi</p></div>
+    <div><h2>3.500+</h2><p>Mahasiswa</p></div>
+    <div><h2>95%</h2><p>Lulusan Berkarya</p></div>
+</section>
+
+<section class="about section" id="profil">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=900"
+             alt="Gedung universitas">
+    </div>
+    <div class="about-text">
+        <span class="tag">TENTANG KAMI</span>
+        <h2>Mencetak Generasi Unggul untuk Masa Depan</h2>
+        <p>
+            Universitas Cendekia Nusantara hadir sebagai institusi
+            pendidikan yang mengutamakan kualitas akademik,
+            kreativitas, teknologi, dan karakter.
+        </p>
+        <p>
+            Kami percaya bahwa setiap mahasiswa memiliki potensi
+            untuk menciptakan perubahan positif bagi masyarakat.
+        </p>
+        <a href="#prodi" class="btn-primary">Lihat Program Studi →</a>
+    </div>
+</section>
+
+<section class="program section" id="prodi">
+    <div class="section-heading">
+        <span class="tag">PILIH MASA DEPANMU</span>
+        <h2>Program Studi Unggulan</h2>
+        <p>Temukan bidang ilmu yang sesuai dengan minat dan cita-citamu.</p>
+    </div>
+
+    <div class="program-grid">
+        <article class="program-card">
+            <div class="program-icon">💻</div>
+            <h3>Teknik Informatika</h3>
+            <p>Belajar pemrograman, teknologi digital, dan pengembangan aplikasi.</p>
+        </article>
+
+        <article class="program-card">
+            <div class="program-icon">📊</div>
+            <h3>Sistem Informasi</h3>
+            <p>Menggabungkan teknologi informasi dengan kebutuhan bisnis.</p>
+        </article>
+
+        <article class="program-card">
+            <div class="program-icon">📈</div>
+            <h3>Manajemen</h3>
+            <p>Mengembangkan kemampuan kepemimpinan dan pengelolaan bisnis.</p>
+        </article>
+
+        <article class="program-card">
+            <div class="program-icon">💰</div>
+            <h3>Akuntansi</h3>
+            <p>Mempelajari pengelolaan keuangan dan pelaporan bisnis.</p>
+        </article>
+    </div>
+</section>
+
+<section class="admission section" id="pendaftaran">
+    <div class="section-heading">
+        <span class="tag">GABUNG BERSAMA KAMI</span>
+        <h2>Formulir Pendaftaran Mahasiswa Baru</h2>
+        <p>Isi data berikut untuk mencoba simulasi pendaftaran.</p>
+    </div>
+
+    <form id="formDaftar">
+        <label>Nama Lengkap</label>
+        <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Masukkan email aktif" required>
+
+        <label>Nomor Telepon</label>
+        <input type="tel" id="telepon" placeholder="Masukkan nomor telepon" required>
+
+        <label>Program Studi</label>
+        <select id="jurusan" required>
+            <option value="">Pilih program studi</option>
+            <option>Teknik Informatika</option>
+            <option>Sistem Informasi</option>
+            <option>Manajemen</option>
+            <option>Akuntansi</option>
+        </select>
+
+        <button type="submit" class="btn-primary">Kirim Pendaftaran →</button>
+        <p id="pesan"></p>
+    </form>
+</section>
+
+<footer>
+    <div>
+        <h3>Universitas Cendekia Nusantara</h3>
+        <p>Membangun pendidikan, menciptakan masa depan.</p>
+    </div>
+    <p>© 2026 Universitas Cendekia Nusantara. Proyek tugas akhir Desain Web.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

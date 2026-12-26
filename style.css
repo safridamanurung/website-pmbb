@@ -1,0 +1,379 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fafc;
+    color: #24344b;
+}
+
+.header {
+    background: white;
+    min-height: 82px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 3px 15px #0000000c;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #142b4a;
+    text-decoration: none;
+}
+
+.logo span {
+    background: #142b4a;
+    color: #f2bd57;
+    padding: 12px;
+    border-radius: 9px;
+    font-weight: bold;
+}
+
+.logo div {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo small {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #34445b;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #d99e31;
+}
+
+.nav-button, .btn-primary {
+    background: #dca63f;
+    color: #142b4a;
+    padding: 13px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle {
+    display: none;
+    background: #142b4a;
+    color: white;
+    padding: 9px 13px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 90px 9%;
+    background:
+      linear-gradient(90deg, #102844f2, #102844a8),
+      url("https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=1600")
+      center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.tag {
+    display: inline-block;
+    color: #c28b27;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero .tag {
+    color: #f4c86d;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #f2bd57;
+}
+
+.hero p {
+    color: #e1e8f0;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    color: white;
+    border: 1px solid white;
+    border-radius: 7px;
+    padding: 13px 20px;
+    text-decoration: none;
+}
+
+.stats {
+    background: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    padding: 35px 7%;
+    gap: 20px;
+}
+
+.stats h2 {
+    font-size: 32px;
+    color: #17385f;
+    margin-bottom: 8px;
+}
+
+.stats p {
+    color: #718096;
+    font-size: 14px;
+}
+
+.section {
+    padding: 85px 9%;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-text h2, .section-heading h2 {
+    font-size: 34px;
+    color: #142b4a;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.about-text p {
+    line-height: 1.9;
+    color: #64748b;
+    margin-bottom: 17px;
+}
+
+.about-text .btn-primary {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.program {
+    background: #edf3f8;
+}
+
+.section-heading {
+    text-align: center;
+    margin: 0 auto 40px;
+    max-width: 650px;
+}
+
+.section-heading p {
+    color: #718096;
+    line-height: 1.7;
+}
+
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.program-card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #142b4a0c;
+    transition: 0.3s;
+}
+
+.program-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px #142b4a18;
+}
+
+.program-icon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.program-card h3 {
+    color: #17385f;
+    margin-bottom: 13px;
+}
+
+.program-card p {
+    color: #718096;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.admission form {
+    max-width: 600px;
+    background: white;
+    padding: 35px;
+    margin: auto;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px #142b4a10;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admission label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.admission input, .admission select {
+    padding: 14px;
+    border: 1px solid #dbe2ea;
+    border-radius: 7px;
+    font-size: 15px;
+    background: #fff;
+}
+
+.admission input:focus, .admission select:focus {
+    outline: 2px solid #dca63f;
+}
+
+.admission button {
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+#pesan {
+    color: #16834c;
+    line-height: 1.6;
+}
+
+footer {
+    background: #102844;
+    color: white;
+    padding: 40px 9%;
+    text-align: center;
+    line-height: 2;
+}
+
+footer p {
+    color: #bdc9d7;
+    font-size: 13px;
+}
+
+@media(max-width: 900px) {
+    .program-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        gap: 30px;
+    }
+}
+
+@media(max-width: 650px) {
+    .header {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 18px;
+        padding: 15px 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 75px 7%;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 260px;
+    }
+
+    .program-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2,
+    .about-text h2 {
+        font-size: 27px;
+    }
+
+    .admission form {
+        padding: 23px;
+    }
+}
